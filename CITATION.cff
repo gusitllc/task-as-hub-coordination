@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Task-as-Hub Coordination for a Mixed Human/AI-Agent Workforce"
+abstract: >-
+  A technical defensive publication describing a coordination and
+  accountability architecture for a workforce composed of both humans and
+  autonomous AI agents. A single mutable database-backed Task record is the
+  authoritative owner of a unit of work. Each work session, progress note,
+  resolution note, timesheet rollup, and activity-ledger entry references the
+  Task by foreign key (an id-reference-only, no-double-entry invariant) rather
+  than copying data. Concurrent agents acquire and arbitrate write ownership at
+  task-record write time through the record's finite-state lifecycle, in lieu
+  of using a version-control branch as the coordination primitive; effort totals
+  are mechanically aggregated from referenced calendar work-session durations
+  rather than hand-keyed. The document is published to establish dated, citable
+  prior art and to keep the described techniques freely practiceable.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    name-suffix: "PhD"
+    affiliation: "Gus IT LLC (Florida, USA)"
+date-released: "2026-06-25"
+version: "1.0"
+license: AGPL-3.0-or-later
+keywords:
+  - defensive publication
+  - prior art
+  - AI agents
+  - multi-agent coordination
+  - concurrency control
+  - workflow orchestration
+  - mixed human-AI workforce
+  - audit trail

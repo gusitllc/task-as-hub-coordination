@@ -1,0 +1,13 @@
+{
+  "name": "task-as-hub-coordination",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clean-room illustrative reference for the Task-as-Hub coordination defensive publication.",
+  "type": "commonjs",
+  "license": "AGPL-3.0-or-later",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "check": "node src/self-check.js"
+  }
+}

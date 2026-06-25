@@ -1,0 +1,16 @@
+{
+  "name": "task-as-hub-coordination",
+  "description": "Prior-art defensive publication: a DB-backed Task record owns a unit of work and arbitrates concurrent human/AI-agent writes in lieu of git-branch ownership.",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "ai-agents",
+    "multi-agent-coordination",
+    "workflow-orchestration",
+    "concurrency-control",
+    "human-in-the-loop",
+    "audit-trail"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}
